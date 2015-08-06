@@ -9,7 +9,7 @@ Open the email-sign-up-for-individuals.html on a browser and using these followi
 |John Doe|Type **John Doe** on the **Legal First and Last Name** field |No error message shows|Pass||
 |604789423|Type a less-than-10-digit phone number to the **Phone Number (Day)** field|Error message **Please specify a valid phone number** appears|Pass||
 |101|Type a 10-digit phone number with **INVALID Area code** to the **Phone Number (Day)** field|Error message **Please specify a valid phone number** appears|Fail||
-|006|Type a 10-digit phone number with extension to the **Phone Number (Day)** field|No error message shows|Fail|The validation for Phone Number is unstable. Should remove it for now.|
+|006|Type a 10-digit phone number with extension to the **Phone Number (Day)** field|No error message shows|Fail|The validation for Phone Number does not support phone numbers with extension, so we should remove it for now.|
 |007|||||
 |008|||||
 |009|||||
