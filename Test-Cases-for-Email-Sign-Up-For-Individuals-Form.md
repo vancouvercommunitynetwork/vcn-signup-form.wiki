@@ -1,4 +1,5 @@
 Open the email-sign-up-for-individuals.html on a browser and using these following test cases to test the form validation
+Note: QUnit can be used to automate the test for future.  In addition, the jquerry.validate.js has its own automated unit tests so that we can copy the syntax and apply to our codes.
 
 | Test Cases   |      Descriptions      |  Expected Result |Pass/Fail|Comments|
 |--------------|----------------------|----------------|:-------:|-------------|
